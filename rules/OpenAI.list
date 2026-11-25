@@ -1,0 +1,17 @@
+# OpenAI / ChatGPT / Codex — Quantumult X
+# Core services, static assets, uploads, and feature configuration
+host-suffix, openai.com, OpenAI
+host-suffix, chatgpt.com, OpenAI
+host-suffix, oaistatic.com, OpenAI
+host-suffix, oaiusercontent.com, OpenAI
+host-suffix, oaistatsig.com, OpenAI
+
+# Verification and sign-in dependencies
+host, challenges.cloudflare.com, OpenAI
+host, cdn.openaimerge.com, OpenAI
+host, cdn.workos.com, OpenAI
+host, forwarder.workos.com, OpenAI
+host, frontend-apps-multi-region.workos.com, OpenAI
+host, setup.workos.com, OpenAI
+host, images.workoscdn.com, OpenAI
+host, workos.imgix.net, OpenAI
