@@ -46,7 +46,7 @@ if (typeof $request !== "undefined") {
     : (["GET", "POST"].includes(previousMethod) ? previousMethod : "GET");
 
   if (!cookie) {
-    console.log(`华住会：当前请求未携带 Cookie，已忽略：${requestUrl}`);
+    console.log("华住会：当前请求未携带 Cookie，已忽略");
   } else {
     const cookieChanged = cookie !== $prefs.valueForKey(COOKIE_KEY);
     const saved = {
