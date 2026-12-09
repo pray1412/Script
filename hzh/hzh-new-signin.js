@@ -61,9 +61,7 @@ if (typeof $request !== "undefined") {
       $prefs.setValueForKey(cookie, COOKIE_KEY) &&
       $prefs.setValueForKey(method, METHOD_KEY);
     console.log(`华住会：Cookie ${ok ? "已保存" : "保存失败"}，签到方法 ${method}`);
-    if (!ok) {
-      $notify("华住会", "凭证保存失败", "请检查 Quantumult X 配置");
-    } else if (cookieChanged) {
+    if (ok && cookieChanged) {
       $notify("华住会", "Cookie 已自动更新", isSignInRequest ? `签到方法：${method}` : "已从 App 请求中获取");
     }
   }
